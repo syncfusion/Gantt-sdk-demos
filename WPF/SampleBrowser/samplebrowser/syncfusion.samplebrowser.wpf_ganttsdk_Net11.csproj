@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>syncfusion.samplebrowser.wpf.ganttsdk</AssemblyName>
+    <RootNamespace>syncfusion.samplebrowser.wpf</RootNamespace>
+    <DefineConstants>GANTTSDK</DefineConstants>
+    <AssemblyTitle>syncfusion.samplebrowser.wpf_ganttsdk (LR)</AssemblyTitle>
+  </PropertyGroup>
+  <ItemGroup Condition=" '$(TargetFramework)' == 'net9.0-windows' ">
+    <RuntimeHostConfigurationOption Include="Switch.System.Windows.Controls.DisableDynamicResourceOptimization" Value="true" />
+  </ItemGroup>
+  <ItemGroup Condition=" '$(TargetFrameworkIdentifier)' == '.NETFRAMEWORK' ">
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Syncfusion.SfKanban.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfKanban.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Gantt.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Gantt.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.SfGrid.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfGrid.WPF.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../common/syncfusion.demoscommon.wpf_lib_Net11.csproj">
+      <Name>syncfusion.demoscommon.wpf_lib</Name>
+    </ProjectReference>
+    <ProjectReference Include="../kanban/syncfusion.kanbandemos.wpf_lib_Net11.csproj">
+      <Name>syncfusion.kanbandemos.wpf_lib</Name>
+    </ProjectReference>
+    <ProjectReference Include="../gantt/syncfusion.ganttdemos.wpf_lib_Net11.csproj">
+      <Name>syncfusion.ganttdemos.wpf_lib</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Remove="..\kanban\Assets\**" />
+    <Compile Remove="..\kanban\Behavior\*" />
+    <Page Remove="..\kanban\Views\*" />
+    <Compile Remove="..\kanban\Views\*" />
+    <Compile Remove="..\kanban\Converter\*" />
+    <Compile Remove="..\kanban\ViewModel\*" />
+    <Compile Remove="..\kanban\KanbanDemosViewModel.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="..\gantt\Behaviors\*" />
+    <Compile Remove="..\gantt\Helper\*" />
+    <Compile Remove="..\gantt\Views\*" />
+    <Compile Remove="..\gantt\ViewModel\*" />
+    <Page Remove="..\gantt\Views\*" />
+    <Compile Remove="..\gantt\Model\*" />
+    <Compile Remove="..\gantt\Converter\*" />
+    <None Remove="..\gantt\Images\*" />
+    <None Remove="..\gantt\Assets\**" />
+    <Compile Remove="..\gantt\Data\*" />
+    <Page Remove="..\gantt\Data\*" />
+    <Compile Remove="..\gantt\GanttDemosViewModel.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Remove="Properties\Settings.settings" />
+    <Compile Remove="AutomationMail.cs" />
+    <None Remove="App.config" />
+    <None Remove="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\common\Assets\App.ico" />
+    <Resource Include="wpf-gantt-sdk-splash-screen.png" />
+  </ItemGroup>
+  <PropertyGroup>
+    <ApplicationIcon>App.ico</ApplicationIcon>
+  </PropertyGroup>
+  <Import Project="..\common\demos.common.props" />
+  <Import Project="..\targets\MultiTargeting_Net11.targets" />
+  <PropertyGroup>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+</Project>

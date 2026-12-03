@@ -1,0 +1,70 @@
+<div class="control-section">
+  <div class="content-wrapper">
+    <ejs-kanban #kanbanObj cssClass='kanban-overview' keyField="Status" [dataSource]='kanbanData'
+      [cardSettings]='cardSettings' enableTooltip='true' [swimlaneSettings]='swimlaneSettings' [dialogSettings]='dialogSettings' (cardRendered)='cardRendered($event)'>
+      <e-columns>
+        <e-column *ngFor="let column of columns;" headerText={{column.headerText}} keyField='{{column.keyField}}'
+          allowToggle='{{column.allowToggle}}'>
+          <ng-template #template let-data>
+            <div class="header-template-wrap">
+              <div class="header-icon e-icons {{data.keyField}}"></div>
+              <div class="header-text">{{data.headerText}}</div>
+            </div>
+          </ng-template>
+        </e-column>
+      </e-columns>
+      <ng-template #cardSettingsTemplate let-data>
+        <div class='card-template'>
+          <div class='e-card-header'>
+            <div class='e-card-header-caption'>
+              <div class='e-card-header-title e-tooltip-text'>{{data.Title}}</div>
+            </div>
+          </div>
+          <div class='e-card-content e-tooltip-text'>
+            <div class='e-text'>{{data.Summary}}</div>
+          </div>
+          <div class='e-card-custom-footer'>
+            <div class="e-card-tag-field e-tooltip-text" *ngFor="let tag of data.Tags.split(',');">{{tag}}</div>
+            <div class='e-card-avatar'>{{getString(data.Assignee)}}</div>
+          </div>
+        </div>
+      </ng-template>
+    </ejs-kanban>
+  </div>
+</div>
+
+<div id="action-description">
+    <p>
+        This sample demonstrates a comprehensive task management solution built with the Kanban component, showcasing key features such as card and header customization, swimlane organization, tooltips, and column visibility management to enhance workflow tracking and collaboration.
+    </p>
+</div>
+<div id="description">
+    <p>
+        This sample demonstrates a comprehensive task management scenario built with the Kanban component. It combines multiple features, including customized card and column header templates, swimlane grouping, tooltips, and column toggling to create an interactive workflow management experience.
+    </p>
+    <p>
+        The board is populated using a predefined task collection bound through the 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanban/data-binding" target="_blank">dataSource</a> 
+        property, where each task is mapped to a workflow stage by the 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanban/columns" target="_blank">columns</a> 
+        configuration using the <code>keyField</code> property.
+    </p>
+    <p>
+        In this demo, cards are styled with a 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanban/cards#template" target="_blank">card template</a>
+        that shows the assignee, tags, and a summary, while each column header is rendered with a 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanban/columns#header-template" target="_blank">header template</a> 
+        that includes a status icon. Tasks are grouped by 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanban/swimlane" target="_blank">Assignee</a> 
+        in a swimlane row, with tooltips and column toggling support to enhance interaction.
+    </p>
+    <p>
+        More information on the Essential<sup>®</sup> JS2 Kanban board can be found in this 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanban/getting-started/" target="_blank">documentation section</a>.
+    </p>
+    <p>
+        Looking for the full Angular Kanban component overview, features, pricing and documentation?
+        Visit the <a href="https://www.syncfusion.com/gantt-sdk/angular-kanban-board" target="_blank">Angular Kanban</a> page.
+    </p>
+</div>
+

@@ -1,0 +1,72 @@
+<div class="control-section">
+    <div class="content-wrapper">
+        <div id="resource">
+        </div>
+    </div>
+</div>
+
+<script type="text/x-template" id="resColumnTemplate">
+    ${if(ganttProperties.resourceNames)}
+        ${if(ganttProperties.resourceNames.split('[')[0].includes('Rose Fuller'))}
+            <div class="text" style="width:150px; height:24px; border-radius:100px; background-color:#1c5d8e; display: flex; align-items: center; justify-content: center;">
+                <span style="color:white; font-weight:500;">${ganttProperties.resourceNames}</span>
+            </div>
+        ${/if}
+
+        ${if(ganttProperties.resourceNames.split('[')[0].includes('Fuller King'))}
+            <div class="text" style="width:150px; height:24px; border-radius:100px; background-color:#4a7537; display: flex; align-items: center; justify-content: center;">
+                <span style="color:white; font-weight:500;">${ganttProperties.resourceNames}</span>
+            </div>
+        ${/if}
+
+        ${if(ganttProperties.resourceNames.split('[')[0].includes('Van Jack'))}
+            <div class="text" style="width:150px; height:24px; border-radius:100px; background-color:#b24531; display: flex; align-items: center; justify-content: center;">
+                <span style="color:white; font-weight:500;">${ganttProperties.resourceNames}</span>
+            </div>
+        ${/if}
+
+        ${if(ganttProperties.resourceNames.split('[')[0].includes('Bergs Anton'))}
+            <div class="text" style="width:150px; height:24px; border-radius:100px; background-color:#a53576; display: flex; align-items: center; justify-content: center;">
+                <span style="color:white; font-weight:500;">${ganttProperties.resourceNames}</span>
+            </div>
+        ${/if}
+
+        ${if(ganttProperties.resourceNames.split('[')[0].includes('Tamer Vinet'))}
+            <div class="text" style="width:150px; height:24px; border-radius:100px; background-color:#635688; display: flex; align-items: center; justify-content: center;">
+                <span style="color:white; font-weight:500;">${ganttProperties.resourceNames}</span>
+            </div>
+        ${/if}
+   ${/if}
+</script>
+
+<div id="action-description">
+    <p>This sample demonstrates resource allocation in the Gantt Chart by assigning resources to project tasks and visualizing their workload across the project schedule.</p>
+</div>
+
+<div id="description">
+    <p>This example demonstrates how to assign resources to tasks and visualize resource allocation in the Gantt Chart. Resource information is mapped using the <a target="_blank" href="https://ej2.syncfusion.com/documentation/api/gantt#resourcefields">resourceFields:</a> property and displayed through task labels and resource columns.</p>
+    <p>The <code>work</code> field represents the total effort required to complete a task. When work values and resource assignments are defined, task duration and scheduling values are automatically calculated based on the configured <code>workUnit</code>.</p>
+    <p>Resources are mapped using the following fields:</p>
+    <ul>
+        <li><code>id</code>: To map resource ID</li>
+        <li><code>name</code>: To map resource name</li>
+        <li><code>unit</code>: To map resource unit</li>
+    </ul>
+    <p>This sample uses the <code>FixedWork</code> task type, where the work value remains constant while duration and resource units are recalculated during editing. The Gantt Chart also supports the following task types:</p>
+    <ul>
+        <li><code>FixedDuration</code>: Duration remains constant while work and resource units are recalculated.</li>
+        <li><code>FixedWork</code>: Work remains constant while duration and resource units are recalculated.</li>
+        <li><code>FixedUnit</code>: Resource units remain constant while work and duration are recalculated.</li>
+    </ul>
+    <p>
+    <p style="font-weight: 500">Injecting Module:</p>
+    <p>
+        Gantt component features are segregated into individual feature-wise modules. To use selection feature, inject the
+        <code>Selection</code> module using the <code>Gantt.Inject(Selection)</code> method. To use markers feature, inject the
+        <code>DayMarkers</code> module using the <code>Gantt.Inject(DayMarkers)</code> method.
+        To edit resource unit, task type and duration feature, inject the <code>Toolbar</code> and <code>Edit</code> modules using the
+        <code>Gantt.Inject(Toolbar)</code> and <code>Gantt.Inject(Edit)</code> methods.
+    </p> 
+    <p>More information on the Essential<sup>®</sup> JS2 Gantt Chart can be found in this <a target="_blank" href="https://ej2.syncfusion.com/documentation/gantt/work">resources</a> documentation section.</p>
+    <p>Looking for the full JavaScript Gantt Chart component overview, features, pricing, and documentation? Visit the <a target="_blank" href="https://www.syncfusion.com/javascript-ui-controls/js-gantt-chart">JavaScript Gantt Chart</a> page.</p>
+</div>

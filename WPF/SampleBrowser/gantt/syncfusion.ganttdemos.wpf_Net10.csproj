@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>syncfusion.ganttdemos.wpfapplication</AssemblyName>
+    <RootNamespace>syncfusion.ganttdemos.wpf</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup Condition=" '$(TargetFramework)' == 'net9.0-windows' ">
+    <RuntimeHostConfigurationOption Include="Switch.System.Windows.Controls.DisableDynamicResourceOptimization" Value="true" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../common/syncfusion.demoscommon.wpf_lib_Net10.csproj" />
+    <ProjectReference Include="syncfusion.ganttdemos.wpf_lib_Net10.csproj" />
+    <Reference Include="Syncfusion.Gantt.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.Gantt.WPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.SfGrid.WPF">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\$(SyncfusionAssemblyLocation)\Syncfusion.SfGrid.WPF.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup Condition=" '$(TargetFrameworkIdentifier)' == '.NETFRAMEWORK' ">
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="Behaviors\*" />
+    <Compile Remove="Helper\*" />
+    <Compile Remove="Views\*" />
+    <Compile Remove="ViewModel\*" />
+    <Page Remove="Views\*" />
+    <Compile Remove="Model\*" />
+    <Compile Remove="Converter\*" />
+    <None Remove="Images\*" />
+    <None Remove="Assets\**" />
+    <Compile Remove="Data\*" />
+    <Page Remove="Data\*" />
+    <Compile Remove="GanttDemosViewModel.cs" />
+  </ItemGroup>
+  <Import Project="..\common\demos.common.props" />
+  <Import Project="..\targets\MultiTargeting_Net10.targets" />
+</Project>

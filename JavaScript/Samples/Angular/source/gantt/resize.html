@@ -1,0 +1,20 @@
+<div id="action-description">
+    <p>This sample demonstrates column resizing in the Gantt Chart. Resize a column by dragging the right edge of its header to adjust the column width.</p>
+</div>
+<div class="control-section">
+    <ejs-gantt id="columnResize" height="650px" rowHeight="46" taskbarHeight="25" [dataSource]="data" [taskFields]="taskSettings" [columns]="columns"
+        [labelSettings]="labelSettings" [splitterSettings]="splitterSettings" [treeColumnIndex]="1" [allowResizing]="true"
+        [allowSelection]="true" [projectStartDate]="projectStartDate" [projectEndDate]="projectEndDate" [highlightWeekends]="true">
+    </ejs-gantt>
+    <div style="float: right; margin: 10px;">Source:
+        <a href="https://en.wikipedia.org/wiki/Construction" target="_blank">https://en.wikipedia.org/</a>
+    </div>
+</div>
+<div id="description">
+    <p>Columns can be resized interactively by dragging the right edge of a column header. Individual columns can also define <code>minWidth</code> and <code>maxWidth</code> values to restrict resizing within a specified range. To enable resizing, set the <code><a target="_blank" href="https://ej2.syncfusion.com/angular/documentation/api/gantt/columnModel/#allowresizing">allowResizing</a></code> property to <code>true</code>.</p>
+    <p>In this sample, the <code>Task Name</code> column can be resized between 120 and 300 pixels, while resizing is disabled for the <code>Duration</code> column using the column-level <code><a target="_blank" href="https://ej2.syncfusion.com/angular/documentation/api/gantt/columnModel/#allowresizing">allowResizing</a></code> property.</p>
+    <p>Gantt component features are segregated into individual feature-wise modules. To use Resize, and markers feature, inject 
+        <code>ResizeService</code>, and <code>DayMarkersService</code> into the <code>&#64;NgModule.providers</code> section.</p>
+    <p>More information on the Essential<sup>®</sup> Angular Gantt Chart can be found in this <a target="_blank" href="https://ej2.syncfusion.com/angular/documentation/gantt/columns/column-resizing">columns resizing</a> documentation section.</p>
+    <p>Looking for the full Angular Gantt Chart component overview, features, pricing, and documentation? Visit the <a target="_blank" href="https://www.syncfusion.com/angular-components/angular-gantt-chart">Angular Gantt Chart</a> page.</p>
+</div>

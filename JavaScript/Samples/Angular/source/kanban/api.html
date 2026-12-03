@@ -1,0 +1,100 @@
+<div class="control-section">
+    <div class="col-lg-9 content-wrapper">
+        <ejs-kanban #kanbanObj cssClass='kanban-api' keyField='Status' [dataSource]='kanbanData'
+            [cardSettings]='cardSettings'>
+            <e-columns>
+                <e-column headerText='To Do' keyField='Open'></e-column>
+                <e-column headerText='In Progress' keyField='InProgress'></e-column>
+                <e-column headerText='Done' keyField='Close'></e-column>
+            </e-columns>
+        </ejs-kanban>
+        <ejs-dialog #Dialog [buttons]='dlgButtons' header='Validation' [showCloseIcon]='showCloseIcon' [isModal]='isModal' [visible]='visible' [width]='width'>
+        </ejs-dialog>
+    </div>
+    <div class="col-lg-3 property-section property-customization">
+        <div class="property-panel-section">
+            <p class="property-panel-header">Add Column</p>
+            <div class="property-panel-content">
+                <form id="addForm" [formGroup]="reactForm">
+                    <table>
+                        <tr>
+                            <td>
+                                <ejs-textbox #header formControlName="check" id="text" class="e-input" type="text"
+                                    placeholder="Text Field"></ejs-textbox>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <ejs-dropdownlist id='key' #dropdown formControlName="key" [dataSource]='statusData'
+                                    placeholder='Key Field'>
+                                </ejs-dropdownlist>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <ejs-numerictextbox #colIndex formControlName="index" id="index" format='###.##' min="0" value="0"
+                                    placeholder="Index">
+                                </ejs-numerictextbox>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class='e-check'>
+                                <button ejs-button id='add' class="e-btn" (click)="onAdd()" type="submit">Add</button>
+                            </td>
+                        </tr>
+                    </table>
+                </form>
+            </div>
+            <p class="property-panel-header">Delete Column</p>
+            <div class="property-panel-content">
+                <form id="deleteForm" [formGroup]="orderForm">
+                    <table>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <ejs-numerictextbox #columnIndex formControlName="deteteIndex" id="deteteIndex"
+                                        format='###.##' min="0" value="0" placeholder="Index">
+                                    </ejs-numerictextbox>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class='e-check'>
+                                    <button ejs-button id='delete' class="e-btn" (click)="onDelete()">Delete</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="action-description">
+    <p>
+        This sample demonstrates dynamic column management in the Kanban component.
+        Users can add new columns or remove existing ones at runtime through the provided property panel, allowing the board structure to be customized without reloading the page.
+    </p>
+</div>
+<div id="description">
+    <p>
+        This sample demonstrates how to dynamically add and remove columns in the Kanban component using the available public methods.
+    </p>
+    <ul>
+        <li>
+            <a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#addcolumn" target="_blank">addColumn</a>: 
+            Adds a new column to the Kanban board at the specified position. In this sample, the column is configured using <code>keyField</code>, <code>headerText</code>, and <code>showItemCount</code> properties.
+        </li>
+        <li>
+           <a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#deletecolumn" target="_blank">deleteColumn</a>: 
+            Removes an existing column from the Kanban board based on the specified column index. 
+        </li>
+    </ul>
+    <p>
+        More information on the Essential<sup>®</sup> JS2 Kanban board can be found in this 
+        <a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#addcolumn" target="_blank"> add column </a> documentation section.
+    </p>
+    <p>
+        Looking for the full Angular Kanban component overview, features, pricing and documentation?
+        Visit the <a href="https://www.syncfusion.com/gantt-sdk/angular-kanban-board" target="_blank">Angular Kanban</a> page.
+    </p>
+</div>
