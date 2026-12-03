@@ -1,0 +1,80 @@
+<div class="control-section">
+    <div class="col-lg-9 content-wrapper">
+        <ejs-kanban #kanbanObj cssClass='kanban-events' keyField='Status' [dataSource]='kanbanData'
+            [cardSettings]='cardSettings' [swimlaneSettings]='swimlaneSettings' (created)='OnCreate()'
+            (actionBegin)='OnActionBegin()' (actionComplete)='OnActionComplete()'
+            (actionFailure)='OnActionFailure()' (dataBinding)='OnDataBinding()'
+            (dataBound)='OnDataBound()' (cardRendered)='OnCardRendered($event)'
+            (queryCellInfo)='OnQueryCellInfo()' (cardClick)='OnCardClick($event)'
+            (cardDoubleClick)='OnCardDoubleClick($event)' (dragStart)='OnDragStart()' (drag)='OnDrag()'
+            (dragStop)='OnDragStop()'>
+            <e-columns>
+                <e-column headerText='To Do' keyField='Open' allowToggle='true'></e-column>
+                <e-column headerText='In Progress' keyField='InProgress' allowToggle='true'></e-column>
+                <e-column headerText='Done' keyField='Close' allowToggle='true'></e-column>
+            </e-columns>
+        </ejs-kanban>
+    </div>
+    <div class="col-lg-3 property-section">
+        <div class="property-panel-section">
+            <div class="property-panel-header">Properties</div>
+            <div class="property-panel-content">
+                <div id="property" class="property-panel-table" title="Properties">
+                    <table id="property" title="Event Trace">
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="eventarea">
+                                        <span class="EventLog" id="EventLog"></span>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="evtbtn">
+                                        <button ejs-button id='clear' class="e-btn" (click)="onClear()">Clear</button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="action-description">
+    <p>
+        This sample demonstrates the client-side event capabilities of the Kanban component, providing insights into user interactions and component lifecycle activities through real-time event monitoring.
+    </p>
+</div>
+<div id="description">
+    <p>
+        This sample demonstrates the client-side events available in the Kanban component and how they can be used to monitor user interactions, data operations, rendering processes, and drag-and-drop actions.
+        All events triggered by the board are logged in the event tracer panel for easy tracking and debugging.
+    </p>
+    <p>The following events are showcased in this sample:</p>
+    <ol>
+        <li><a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#created" target="_blank">created</a></li>
+        <li><a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#actionbegin" target="_blank">actionBegin</a></li>
+        <li><a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#actioncomplete" target="_blank">actionComplete</a></li>
+        <li><a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#actionfailure" target="_blank">actionFailure</a></li>
+        <li><a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#databinding" target="_blank">dataBinding</a></li>
+        <li><a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#databound" target="_blank">dataBound</a></li>
+        <li><a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#cardrendered" target="_blank">cardRendered</a></li>
+        <li><a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#querycellinfo" target="_blank">queryCellInfo</a></li>
+        <li><a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#cardclick" target="_blank">cardClick</a></li>
+        <li><a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#carddoubleclick" target="_blank">cardDoubleClick</a></li>
+        <li><a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#dragstart" target="_blank">dragStart</a></li>
+        <li><a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#drag" target="_blank">drag</a></li>
+        <li><a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#dragstop" target="_blank">dragStop</a></li>
+    </ol>
+    <p>
+        More information on the Essential<sup>®</sup> JS2 Kanban board can be found in this 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanban/columns#header-template" target="_blank">header template</a> documentation section.
+    </p>
+    <p>
+        Looking for the full Angular Kanban component overview, features, pricing and documentation?
+        Visit the <a href="https://www.syncfusion.com/gantt-sdk/angular-kanban-board" target="_blank">Angular Kanban</a> page.
+    </p>
+</div>

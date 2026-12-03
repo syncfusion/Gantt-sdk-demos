@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ 
+  <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/advanced-exporting/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/advanced-filtering/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/baseline-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/baseline/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/checkbox-selection/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/column-menu/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/column-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/constraints/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/context-menu/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/critical-path/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/default-editing/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/dependency-offset/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/dependency-types/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/dialog-editing/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/drag-and-drop/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/event-markers/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/events/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/exporting/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/filtering/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/frozen-column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/grid-lines/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/header-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/holidays/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/indicators/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/infinite-timeline-scrolling/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/keyboard-interactions/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/load-on-demand/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/loading-animation/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/local-data/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/overview/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/remote-data/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/render-optimization/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/reorder/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/resizing/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/resource-allocation/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/resource-multi-taskbar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/resource-view/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/selection/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/self-reference-data/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/serial-number-column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/showhide/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/sorting-api/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/sorting/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/split-tasks/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/task-calendar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/taskbar-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/tasklabel-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/taskMode/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/timeline-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/timeline/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/timezone/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/toolbar-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/tooltip-temp-baseline/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/tooltip-temp-taskbar/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/tooltip-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/undo-redo/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/unscheduled-task/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/virtual-scroll/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/wbs-column/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/work-week/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/working-time-range/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/gantt/zooming/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/api/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/card-addedit-content/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/card-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/card/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/column-rearrangement/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/default/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/dialog-addedit-content/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/dialog-editing/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/events/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/header-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/local-data/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/overview-card-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/overview-column-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/overview/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/remote-data/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/search-filter/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/show-hide/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/sorting-card-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/sorting/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/stacked-header/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/swimlane-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/swimlane/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/toggle-columns/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/tooltip-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/transition-template/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/virtual-card-templete/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/virtual-scrolling/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/wip-validation/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/kanban/workflow/index.html</loc>
+   <lastmod>2026-09-28</lastmod>
+   </url>
+  
+  </urlset>

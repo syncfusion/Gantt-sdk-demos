@@ -1,0 +1,81 @@
+<div class="control-section">
+    <div class="content-wrapper">
+        <ejs-kanban #kanbanObj id="KanbanVirtualScrolling" enableVirtualization="true" [dataSource]='kanbanData' keyField='Status' height='525px'
+            enableTooltip="true" [columns]='columnsSettings' [cardSettings]='cardSettings' 
+            [dialogSettings]="dialogSettings" (cardRendered)="cardRendered($event)">
+           <ng-template #cardSettingsTemplate let-data>
+            <div class='e-card-header'>
+                <div class='e-card-header-caption'>
+                    <div class='e-text e-card-header-title e-tooltip-text'>
+                        {{data.Summary}}
+                    </div>
+                </div>
+            </div>
+            <div class='e-card-footer'>
+                <div class='e-link-wrapper'>
+                    <span class='e-{{data.Type.toLowerCase()}}' title={{data.Type}}></span>
+                    <a class='e-custom-link'>
+                        <span class='e-project'>TASK- </span>
+                        <span class='e-card-footer-text'>{{data.Id}}</span>
+                    </a>
+                </div>
+                <div class='e-custom-wrapper'>
+                    <div class='e-story-points-wrapper'>
+                        <div class='e-story-points' title='Story Point'>
+                            {{data.StoryPoints}}
+                        </div>
+                    </div>
+                    <div class='e-priority e-{{data.Priority.toLowerCase()}}-icon' title='{{data.Priority}}' ></div>
+                    <div class='e-card-avatar' title='{{data.Assignee}}'> {{getString(data.Assignee)}}</div>
+                </div>
+            </div>
+        </ng-template>
+        </ejs-kanban>
+       
+    </div>
+</div>
+<div id="action-description">
+    <p>
+        This sample demonstrates the virtualization capabilities of the Kanban component, enabling efficient rendering and smooth interaction when working with large volumes of workflow data.
+    </p>
+</div>
+
+<div id="description">
+    <p>
+        The sample is configured using a programmatically generated task collection (from
+        <code>generateKanbanDataVirtualScrollData</code>) bound to the 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanban/data-binding" target="_blank">dataSource</a> 
+        property. Each task is grouped under its 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanban/columns" target="_blank">columns</a> 
+        based on the <code>Status</code> field (<code>keyField</code>) across the To Do, In Progress,
+        Code Review, and Done columns. Each card is rendered using a custom 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanban/cards#template" target="_blank">card template</a> 
+        that shows the task summary, type icon, ID, story points, priority icon, and assignee avatar.
+    </p>
+    <p>
+        The Kanban board UI virtualization feature renders only the column cards that are visible
+        within the viewport, without buffering the entire data source. To enable virtualization, set the 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanban/virtual-scrolling" target="_blank">enableVirtualization</a> 
+        property to <code>true</code>. Tooltips are also enabled via the 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanban/tooltip" target="_blank">enableTooltip</a> 
+        property so that the full card title and summary are visible on hover.
+    </p>
+    <p>
+        In this demo, a dataset of 600K items has been configured for the 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanban/data-binding" target="_blank">dataSource</a> 
+        property. Despite the large dataset, the Kanban board efficiently handles the rendering and
+        interaction, ensuring a smooth user experience. Users can seamlessly navigate and interact
+        with the Kanban board, even with such a significant amount of data. The generated task fields
+        include <code>Id</code>, <code>Type</code>, <code>Priority</code>, <code>Status</code>,
+        <code>Assignee</code>, <code>StoryPoints</code>, <code>Tags</code>, and <code>Title</code>,
+        which drive the columns, priority indicator, type icon, story-points badge, and assignee
+        avatar rendered on each card.
+    </p>
+    <p>
+        More information on the Essential<sup>®</sup> JS2 Kanban board can be found in this 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanban/getting-started/" target="_blank">documentation section</a>.
+    </p>
+    <p>
+        Visit the <a href="https://www.syncfusion.com/gantt-sdk/angular-kanban-board" target="_blank">Angular Kanban</a> page for a full overview of the component, including features, pricing and documentation.
+    </p>
+</div>

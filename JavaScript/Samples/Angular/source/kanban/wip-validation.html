@@ -1,0 +1,124 @@
+<div class="control-section kanban-validation ">
+    <div class="col-lg-9 content-wrapper">
+        <ejs-kanban #kanbanObj cssClass='kanban-validation' keyField="Status" [dataSource]='kanbanData'
+            [cardSettings]='cardSettings' [swimlaneSettings]='swimlaneSettings'>
+            <e-columns>
+                <e-column headerText='To Do' keyField='Open' allowToggle='true' showItemCount='true' minCount='6'maxCount='8'>
+                </e-column>
+                <e-column headerText='In Progress' keyField='InProgress' allowToggle='true' showItemCount='true'
+                  allowToggle='true' minCount='2'></e-column>
+                <e-column headerText='Done' keyField='Close' allowToggle='true' showItemCount='true' allowToggle='true'
+                  maxCount='4'></e-column>
+            </e-columns>
+        </ejs-kanban>
+        <ejs-dialog #Dialog [buttons]='dlgButtons' [header]='header' [showCloseIcon]='showCloseIcon' [isModal]='isModal' [visible]='visible' [width]='width'>
+        </ejs-dialog>
+    </div>
+    <div class="col-lg-3 property-section property-customization">
+        <div class="property-panel-section">
+            <p class="property-panel-header">Constraint</p>
+            <div class="property-panel-content">
+                <table class="e-constraint-table">
+                    <tr>
+                        <td class="e-constraint-label">
+                            <div>Type</div>
+                        </td>
+                        <td>
+                            <div>
+                                <ejs-dropdownlist id='type' #dropdown [dataSource]='columnType'
+                                    (change)='changeContraintType($event)' value='Column'>
+                                </ejs-dropdownlist>
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <p class="property-panel-header">Validate Constraints</p>
+            <div class="property-panel-content">
+                <form id="column" [formGroup]="reactForm" novalidate="">
+                    <table class="e-constraint-table">
+                        <tr>
+                            <td class="e-constraint-label">
+                                <div>Columns</div>
+                            </td>
+                            <td>
+                                <ejs-dropdownlist formControlName="check" id='key' #dropdownHeader
+                                    [dataSource]='statusData' (change)='changeColumns($event)' [fields]='fields'
+                                    placeholder='Header Text '>
+                                </ejs-dropdownlist>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="e-constraint-label">
+                                <div>MinCount</div>
+                            </td>
+                            <td>
+                                <ejs-numerictextbox #min formControlName="minIndex" id="minIndex" format='###.##'
+                                    min='0' placeholder="Minimum Count"></ejs-numerictextbox>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="e-constraint-label">
+                                <div>MaxCount</div>
+                            </td>
+                            <td>
+                                <ejs-numerictextbox #max formControlName="maxIndex" id="maxIndex" format='###.##'
+                                    min='0' placeholder="Maximum Count"></ejs-numerictextbox>
+                            </td>
+                        </tr>
+                    </table>
+                    <div class="e-validate" style="padding-top: 13px;text-align: center;">
+                        <button ejs-button id='validate' class="e-btn" (click)="onclick()">Validate</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="action-description">
+    <p>
+        This sample demonstrates the work in progress validation capabilities of the Kanban component, enabling workflow constraints to be applied and monitored for improved task management and process control.
+    </p>
+</div>
+<div id="description">
+    <p>
+        This sample demonstrates work in progress validation in the Kanban component using the 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanban/validation" target="_blank">constraintType</a>
+        property. WIP validation helps enforce workflow limits by controlling the minimum and maximum number of cards allowed within a column or swimlane.
+    </p>
+    <p>
+    The <code>constraintType</code> property supports the following validation modes:
+    </p>
+    <ul>
+        <li>
+            <code>Column</code>: Validates cards based on the total number of cards within a column. This is the default validation mode.
+        </li>
+        <li>
+            <code>Swimlane</code>: Validates cards based on the number of cards within a specific swimlane and column combination.
+        </li>
+        </ul>
+    <p>
+        This sample also demonstrates the following validation-related settings:
+    </p>
+    <ul>
+        <li>
+            <a href="https://ej2.syncfusion.com/angular/documentation/kanban/columns" target="_blank">columns</a>: Allows you to configure validation settings for a selected column.
+        </li>
+        <li>
+            <a href="https://ej2.syncfusion.com/angular/documentation/kanban/validation#minimum-card-limit" target="_blank">minCount</a>:
+            Specifies the minimum number of cards required in a column. A validation indicator is displayed when the card count falls below this limit.
+        </li>
+        <li>
+            <a href="https://ej2.syncfusion.com/angular/documentation/kanban/validation#maximum-card-limit" target="_blank">maxCount</a>:
+            Specifies the maximum number of cards allowed in a column. A validation indicator is displayed when the card count exceeds this limit.
+        </li>
+    </ul>
+    <p>
+        More information on the Essential<sup>®</sup> JS2 Kanban board can be found in this 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanan/validation" target="_blank">wip validation</a> documentation section.
+    </p>
+    <p>
+        Looking for the full Angular Kanban component overview, features, pricing and documentation?
+        Visit the <a href="https://www.syncfusion.com/gantt-sdk/angular-kanban-board" target="_blank">Angular Kanban</a> page.
+    </p>
+</div>

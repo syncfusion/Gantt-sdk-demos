@@ -1,0 +1,69 @@
+<div class="col-lg-9 control-section">
+    <div class="content-wrapper">
+        <div id="ShowHideColumn">
+        </div>
+    </div>
+</div>
+
+<div class="col-lg-3 property-section">
+    <table id="property" title="Properties" style="width: 100%">
+        <tr>
+            <td style="width: 30%">
+                <div>Column</div>
+            </td>
+            <td style="width: 70%;padding-right: 10px">
+                <div id='columnddl'>
+                    <input type="text" tabindex="1" id='ddlelement' style="width:82px;"/>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 30%">
+                <div>
+                    <button class="btn btn-default" style="background:darkgrey" type="button" id="hide" value="Hide">Hide</button>
+                </div>
+            </td>
+            <td style="width: 70%">
+                <div>
+                    <button class="btn btn-default" style="background:darkgrey" type="button" id="show" value="Show" disabled>Show</button>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 30%">
+                <label for="hiddencolumns">Hidden Columns</label>
+            </td>
+            <td style="width: 70%; padding:10px 10px 10px 0px">
+                <div>
+                    <textarea id="hiddencolumns" style="resize: none;height:65px;background-color: #fff; padding: 6px" 
+                    class="form-control" readonly="readonly"></textarea>
+                </div>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<style>
+    #columnddl {
+        min-width: 120px;
+    }
+</style>
+
+<div id="action-description">
+    <p>This sample demonstrates dynamic show/hide columns feature of Gantt. Select column name from the properties panel, 
+        and then click hide/show to toggle visibility.
+     </p>
+</div>
+
+<div id="description">
+    <p>The Gantt Chart provides built-in methods to dynamically control column visibility using the <code>showColumn</code> and <code>hideColumn</code> methods.</p>
+    <p>In this example, select a column from the dropdown list and click the corresponding show or hide button to toggle its visibility. The list of currently hidden columns is displayed in the property panel. Column visibility can also be configured during initial rendering by setting the column's <a target="_blank" href="https://ej2.syncfusion.com/documentation/api/gantt/columnModel/#visible">visible</a> property to <code>false</code>.
+    </p>
+    <p style="font-weight: 500">Injecting Module:</p>
+    <p>
+        Gantt component features are segregated into individual feature-wise modules. To use a selection feature, inject the
+        <code>Selection</code> module using the <code>Gantt.Inject(Selection)</code> method.
+    </p>
+    <p>More information on the Essential<sup>®</sup> JS2 Gantt Chart can be found in this <a target="_blank" href="https://ej2.syncfusion.com/documentation/gantt/columns/columns#show-or-hide-columns-dynamically">columns</a> documentation section.</p>
+    <p>Looking for the full JavaScript Gantt Chart component overview, features, pricing, and documentation? Visit the <a target="_blank" href="https://www.syncfusion.com/javascript-ui-controls/js-gantt-chart">JavaScript Gantt Chart</a> page.</p>
+</div>

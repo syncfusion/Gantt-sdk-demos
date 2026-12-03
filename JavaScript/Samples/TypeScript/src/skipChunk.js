@@ -1,0 +1,1 @@
+window.sampleSkip = ["ai-gantt","ai-kanban","gantt","images","kanban"]

@@ -1,0 +1,50 @@
+<div class="control-section">
+    <div class="control_wrapper">
+        <div id='Kanban'></div>
+    </div>
+</div>
+<script id="swimlaneTemplate" type="text/x-jsrender">
+    <div class='swimlane-template e-swimlane-template-table'>
+        <div class="e-swimlane-row-text"><img src="./src/kanban/images/${keyField}.png" alt=""/><span>${textField}</span></div>
+    </div>
+</script>
+<style>
+    .swimlane-template {
+        font-size: 15px;
+        font-weight: 500;
+        padding-left: 4px;
+    }
+
+    .swimlane-template img {
+        height: 24px;
+        width: 24px;
+        border-radius: 50%;
+    }
+
+    .swimlane-template span {
+        padding-left: 10px;
+    }
+</style>
+<div id="action-description">
+    <p>
+        This sample demonstrates swimlane template customization in the Kanban component, enabling workflow items to be organized and presented with personalized swimlane headers for improved task visualization.
+    </p>
+</div>
+<div id="description">
+    <p>
+        This sample demonstrates swimlane header customization in the Kanban component using the
+        <a href="https://ej2.syncfusion.com/javascript/documentation/kanban/swimlane#template" target="_blank">swimlaneSettings.template</a>
+        property. A custom template can be defined using a string template or an HTML element to personalize the appearance of swimlane headers.
+    </p>
+    <p>
+    In this sample, each swimlane header is rendered with resource-specific information, including an avatar image and assignee details, providing a more intuitive and visually engaging way to identify workflow ownership.
+    </p>
+    <p>
+        More information on the Essential<sup>®</sup> JS2 Kanban board can be found in this
+        <a href="https://ej2.syncfusion.com/javascript/documentation/kanban/swimlane#template" target="_blank">swimlane template</a> documentation section.
+    </p>
+    <p>
+        Looking for the full JavaScript Kanban component overview, features, pricing and documentation?
+        Visit the <a href="https://www.syncfusion.com/javascript-ui-controls/js-kanban-board" target="_blank">JavaScript Kanban</a> page.
+    </p>
+</div>

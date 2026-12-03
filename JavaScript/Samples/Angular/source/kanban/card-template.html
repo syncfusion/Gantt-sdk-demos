@@ -1,0 +1,102 @@
+<div class="control-section">
+  <div class="content-wrapper">
+    <ejs-kanban #kanbanObj cssClass='kanban-card-template' keyField='Category' [dataSource]='kanbanData'
+      [cardSettings]='cardSettings'>
+      <e-columns>
+        <e-column headerText='Menu' keyField='Menu'></e-column>
+        <e-column headerText='Order' keyField='Order'></e-column>
+        <e-column headerText='Ready to Serve' keyField='Ready to Serve'></e-column>
+        <e-column headerText='Delivered' keyField='Delivered'></e-column>
+      </e-columns>
+      <ng-template #cardSettingsTemplate let-data>
+        <div class='card-template'>
+          <div class='card-template-wrap'>
+            <table class='card-template-wrap'>
+              <colgroup>
+                <col style="width:55px">
+                <col>
+              </colgroup>
+              <tbody>
+                <tr>
+                  <td class='e-image'>
+                    <img src="./assets/kanban/images/{{data.ImageURL}}" alt="{{data.ImageURL}}" />
+                  </td>
+                  <td class='e-title'>
+                    <div class="e-card-stacked">
+                      <div class='e-card-header'>
+                        <div class='e-card-header-caption'>
+                          <div class='e-card-header-title e-tooltip-text'>{{data.Title}}</div>
+                        </div>
+                      </div>
+                      <div class="e-card-content" style="line-height:2.75em">
+                        <table class='card-template-wrap' style="table-layout: auto;">
+                          <tbody>
+                            <tr>
+                              <td colspan="2" *ngIf='data.Category =="Menu" || data.Category=="Order" || data.Category=="Ready to Serve"'>
+                                <div class='e-description e-tooltip-text' *ngIf='data.Category == "Menu"'>{{data.Description}}</div>
+                                <div class='e-description e-tooltip-text' *ngIf='data.Category != "Menu"'>{{data.OrderID}}</div>
+                              </td>
+                              <td class='card-content' *ngIf='data.Category == "Delivered"'>
+                                <div class='e-description e-tooltip-text'>{{data.OrderID}}</div>
+                                <div class='e-icons e-circle-check'></div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td class='card-content' *ngIf='data.Category == "Menu"'>
+                                <div class='e-size e-tooltip-text'>{{data.Size}}</div>
+                                <div class='e-price e-tooltip-text'>{{data.Price}}</div>
+                              </td>
+                              <td class='card-content' *ngIf='data.Category != "Menu"'>
+                                <div class='e-preparingText e-tooltip-text' *ngIf='data.Category == "Order"'>Preparing</div>
+                                <div class='e-readyText e-tooltip-text' *ngIf='data.Category == "Ready to Serve"'>Ready to Serve</div>
+                                <div class='e-deliveredText e-tooltip-text' *ngIf='data.Category == "Delivered"'>Delivered</div>
+                                <div class='e-time e-tooltip-text' *ngIf='data.Category == "Order"'>
+                                  <div class='e-icons e-clock'></div>
+                                  <div class='e-mins'>15 mins</div>
+                                </div>
+                                <div class='e-time e-tooltip-text' *ngIf='data.Category == "Ready to Serve"'>
+                                  <div class='e-icons e-clock'></div>
+                                  <div class='e-mins'>5 mins</div>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </ng-template>
+    </ejs-kanban>
+  </div>
+</div>
+<div id="action-description">
+    <p>
+        This sample demonstrates how to customize the appearance and editing experience of Kanban cards using card and dialog templates.
+    </p>
+</div>
+<div id="description">
+    <p>
+        This sample demonstrates how to customize the appearance of Kanban cards and dialogs using templates. The 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanban/cards#template" target="_blank">cardSettings.template</a>
+        property allows you to define a custom card layout using a string template or an HTML element. In this sample, the card template displays order details such as the pizza image, title, description, status indicators, and tags.
+    </p>
+    <p>
+        The editing dialog is customized using the <a href="https://ej2.syncfusion.com/angular/documentation/kanban/dialog" target="_blank">dialogSettings.template</a> property. The 
+        <a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#dialogopen" target="_blank">dialogOpen</a> and 
+        <a href="https://ej2.syncfusion.com/angular/documentation/api/kanban/index-default#dialogclose" target="_blank">dialogClose</a> 
+        events are used to initialize and update the dialog fields during the editing process.
+    </p>
+    <p>
+        More information on the Essential<sup>®</sup> JS2 Kanban board can be found in this 
+        <a href="https://ej2.syncfusion.com/angular/documentation/kanban/cards#template" target="_blank">card template </a> documentation section.
+    </p>
+    <p>
+        Looking for the full Angular Kanban component overview, features, pricing and documentation?
+        Visit the <a href="https://www.syncfusion.com/gantt-sdk/angular-kanban-board" target="_blank">Angular Kanban</a> page.
+    </p>
+</div>
