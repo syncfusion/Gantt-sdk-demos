@@ -19,7 +19,7 @@ Each sample in this repository shows one feature of a component. Start with the 
 
 | Component | What it does | Platforms |
 |---|---|---|
-| [Gantt Chart](#gantt-chart) | Shows project tasks on a timeline. Supports parent and child tasks, dependencies, baselines, critical path, resources and editing. | React, Angular, Blazor, JavaScript, TypeScript, Vue, ASP.NET Core, ASP.NET MVC, WPF, WinUI, UWP |
+| [Gantt Chart](#gantt-chart) | Shows project tasks on a timeline. Supports parent and child tasks, dependencies, baselines, critical path, resources and editing. | React, Angular, Blazor, JavaScript, TypeScript, Vue, ASP.NET Core, ASP.NET MVC, WPF, UWP |
 | [Kanban Board](#kanban-board) | Shows work items as cards in workflow columns. Supports swimlanes, work-in-progress limits, card templates, drag and drop, filtering, sorting and editing. | React, Angular, Blazor, JavaScript, TypeScript, Vue, ASP.NET Core, ASP.NET MVC, WPF, WinUI, UWP, .NET MAUI |
 
 ## <a name="gantt-chart"></a>Gantt Chart
@@ -35,7 +35,6 @@ Each sample in this repository shows one feature of a component. Start with the 
 | ASP.NET Core | [`ASP.NET Core/Pages/Gantt`](ASP.NET%20Core/Pages/Gantt) | [Getting started](https://help.syncfusion.com/gantt-sdk/asp-net-core/gantt-chart/getting-started) |
 | ASP.NET MVC | [`ASP.NET MVC/Views/GanttChart`](ASP.NET%20MVC/Views/GanttChart) | [Getting started](https://help.syncfusion.com/gantt-sdk/asp-net-mvc/gantt-chart/getting-started) |
 | WPF | [`WPF/gantt`](WPF/gantt) | [Getting started](https://help.syncfusion.com/gantt-sdk/wpf/gantt-chart/getting-started) |
-| WinUI | [`WinUI/SampleBrowser`](WinUI/SampleBrowser) | [WinUI documentation](https://help.syncfusion.com/gantt-sdk/winui/) |
 | UWP | [`UWP/SfGantt`](UWP/SfGantt) | [Getting started](https://help.syncfusion.com/gantt-sdk/uwp/gantt-chart/getting-started) |
 
 ## <a name="kanban-board"></a>Kanban Board
