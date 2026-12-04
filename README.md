@@ -44,7 +44,7 @@ Each sample in this repository shows one feature of a component. Start with the 
 | React | [`React/kanban`](React/kanban) | [Getting started](https://help.syncfusion.com/gantt-sdk/react/kanban/getting-started) |
 | Angular | [`Angular/kanban`](Angular/kanban) | [Getting started](https://help.syncfusion.com/gantt-sdk/angular/kanban/getting-started) |
 | Blazor | [`Blazor/Common/Pages/Kanban`](Blazor/Common/Pages/Kanban) | [Getting started](https://help.syncfusion.com/gantt-sdk/blazor/kanban/getting-started-with-web-app) |
-| JavaScript | [`JavaScript/kanban`](JavaScript/kanban) | [Getting started](https://help.syncfusion.com/gantt-sdk/javascript/kanban/es5-getting-started) |
+| JavaScript | [`JavaScript/kanban`](JavaScript/kanban) | [Getting started](https://help.syncfusion.com/gantt-sdk/javascript/kanban/getting-started) |
 | TypeScript | [`TypeScript/kanban`](TypeScript/kanban) | [Getting started](https://help.syncfusion.com/gantt-sdk/typescript/kanban/getting-started) |
 | Vue | [`Vue/kanban`](Vue/kanban) | [Getting started](https://help.syncfusion.com/gantt-sdk/vue/kanban/getting-started) |
 | ASP.NET Core | [`ASP.NET Core/Pages/Kanban`](ASP.NET%20Core/Pages/Kanban) | [Getting started](https://help.syncfusion.com/gantt-sdk/asp-net-core/kanban/getting-started) |
